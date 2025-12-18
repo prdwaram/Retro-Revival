@@ -1,0 +1,46 @@
+
+I want you to build a feature or prototype that addresses the theme "Retro Revival". This involves challenging Kiro by asking you to recreate a classic game (such as Tetris, Snake, or Minesweeper) or a retro UI (like a Win95 style) but add a modern AI twist to the gameplay or visuals. This challenge is specifically designed to teach crucial skills in Complex Logic in it.
+
+
+Build a prototype that addresses the theme "R ". This involves challenging Kiro by asking you to recreate a classic game such as Tetris or a retro UI (like a Win95 style) but add a modern AI twist to the gameplay or visuals. 
+
+🔧 Functional Requirements:
+
+- Main goal: Recreate a classic game such as Tetris like old Win95 style, but add a modern AI twist to the gameplay.
+
+- Inputs:
+  - Recreate a classic game such as Tetris
+- Outputs:
+  - Recreate a classic game such as Tetris like old Win95 style, but add a modern AI twist to the gameplay.
+
+
+- Core logic:
+  - classic Tetris game 
+
+- Extra features:
+  - old Win95 style
+  - add a modern AI twist to the gameplay
+
+🎮 Features:
+
+Classic Tetris gameplay with all 7 tetromino pieces
+Authentic Win95 UI styling (window chrome, buttons, panels)
+Score, level, and line tracking
+Next piece preview
+
+🤖 AI Twist:
+
+Real-time board analysis (holes, height, bumpiness detection)
+Smart suggestions based on current/next pieces
+Ghost piece preview showing optimal drop position
+Predictive warnings for dangerous stack heights
+Strategic advice for piece placement
+AI accuracy tracking
+Toggle to enable/disable AI hints
+
+🎯 Controls:
+
+Arrow keys: Move & rotate
+Space: Hard drop
+P: Pause
+Now, build this prototype.

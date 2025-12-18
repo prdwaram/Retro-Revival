@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tetris 95 - AI Enhanced</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="window">
+        <div class="title-bar">
+            <div class="title-bar-text">Tetris 95 - AI Enhanced Edition</div>
+            <div class="title-bar-controls">
+                <button aria-label="Minimize"></button>
+                <button aria-label="Maximize"></button>
+                <button aria-label="Close"></button>
+            </div>
+        </div>
+        <div class="window-body">
+            <div class="menu-bar">
+                <div class="menu-item">Game</div>
+                <div class="menu-item">AI Assistant</div>
+                <div class="menu-item">Help</div>
+            </div>
+            
+            <div class="game-container">
+                <div class="left-panel">
+                    <div class="panel">
+                        <div class="panel-title">Next Piece</div>
+                        <canvas id="nextCanvas" width="80" height="80"></canvas>
+                    </div>
+                    
+                    <div class="panel">
+                        <div class="panel-title">Score</div>
+                        <div class="score-display" id="score">0</div>
+                    </div>
+                    
+                    <div class="panel">
+                        <div class="panel-title">Level</div>
+                        <div class="score-display" id="level">1</div>
+                    </div>
+                    
+                    <div class="panel">
+                        <div class="panel-title">Lines</div>
+                        <div class="score-display" id="lines">0</div>
+                    </div>
+                </div>
+                
+                <div class="game-board">
+                    <canvas id="gameCanvas" width="300" height="600"></canvas>
+                    <div id="gameOver" class="game-over hidden">
+                        <div class="game-over-text">Game Over!</div>
+                        <button class="btn" onclick="restartGame()">New Game</button>
+                    </div>
+                </div>
+                
+                <div class="right-panel">
+                    <div class="panel ai-panel">
+                        <div class="panel-title">🤖 AI Assistant</div>
+                        <div id="aiSuggestion" class="ai-text">
+                            Press SPACE to start!
+                        </div>
+                        <div class="ai-toggle">
+                            <label>
+                                <input type="checkbox" id="aiEnabled" checked>
+                                Enable AI Hints
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="panel">
+                        <div class="panel-title">Controls</div>
+                        <div class="controls-text">
+                            ← → Move<br>
+                            ↑ Rotate<br>
+                            ↓ Soft Drop<br>
+                            SPACE Hard Drop<br>
+                            P Pause
+                        </div>
+                    </div>
+                    
+                    <div class="panel">
+                        <div class="panel-title">AI Stats</div>
+                        <div class="ai-stats" id="aiStats">
+                            Predictions: 0<br>
+                            Accuracy: 0%
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="status-bar">
+                <div class="status-bar-field">Ready</div>
+                <div class="status-bar-field">AI: Active</div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="tetris.js"></script>
+    <script src="ai-assistant.js"></script>
+</body>
+</html>
